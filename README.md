@@ -38,7 +38,7 @@ The pipeline generates the consensus transcriptomic signature, performs function
 ├── 11_metaqc_iqc.r          # Step 12: IQC-like consistency of gene-specific effects
 ├── 12_metaqc_eqc.r          # Step 13: EQC-like functional consistency (Hallmark NES)
 └── results/                 # (Generated) Output directory for tables and figures
-
+```
 ## ⚙️ Requirements & Dependencies
 
 The pipeline was developed and tested on R version 4.2.0 or higher.
