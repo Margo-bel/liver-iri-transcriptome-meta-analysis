@@ -46,20 +46,20 @@ The pipeline was developed and tested on R version 4.2.0 or higher.
 You will need to install the following packages. You can install the CRAN packages using:
 ```r
 
-    install.packages(c(
+install.packages(c(
       "metafor", "limma", "edgeR", "GEOquery", "data.table", 
       "fgsea", "msigdbr", "ggplot2", "dplyr", "tidyr", 
       "pheatmap", "rentrez", "readxl", "gridExtra", "patchwork"
-    ))
+))
 ```
 
 And the Bioconductor packages using:
 ```R
 
-    if (!require("BiocManager", quietly = TRUE))
+if (!require("BiocManager", quietly = TRUE))
         install.packages("BiocManager")
 
-    BiocManager::install(c("DESeq2", "org.Hs.eg.db", "AnnotationDbi"))
+BiocManager::install(c("DESeq2", "org.Hs.eg.db", "AnnotationDbi"))
 ```
 
 ## 💾 Data Preparation
@@ -76,12 +76,12 @@ Open R or RStudio.
 Set the working directory to the project root:
 ```R
 
-    setwd("path/to/your/project")
+setwd("path/to/your/project")
 ```
 Run the master script. It will automatically create the results/ folder, execute the analysis in the correct order, and save all outputs.
 ```R
 
-    source("00_run_all.R")
+source("00_run_all.R")
 ```
 
 ## 📝 Citation
