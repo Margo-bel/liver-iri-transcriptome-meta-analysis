@@ -1,0 +1,359 @@
+gse	gsm	title	stratum	group	baseline_type	pair_id	include	donor_type	precondition	iri	matrix_column
+GSE12720	GSM319257	LivPAPost	H1_transplant	reperfusion	cold_preservation	PA	yes	LD	NR	NR	
+GSE12720	GSM319258	LivVCUDon(RC)	H2_before_cold	baseline	pre_ischemia	VCUb	yes	LD	NR	NR	
+GSE12720	GSM319259	LivVCUPost(RC)	H1_transplant	reperfusion	cold_preservation	VCU	yes	LD	NR	NR	
+GSE12720	GSM319260	LivVCUPre(RC)	H1_transplant	baseline	cold_preservation	VCU	yes	LD	NR	NR	
+GSE12720	GSM319261	Liv19Pre	H1_transplant	baseline	cold_preservation	P19	yes	DBD	NR	NR	
+GSE12720	GSM319262	Liv20Don	H2_before_cold	baseline	pre_ischemia	P20b	yes	DBD	NR	NR	
+GSE12720	GSM319263	Liv20Post	H1_transplant	reperfusion	cold_preservation	P20	yes	DBD	NR	NR	
+GSE12720	GSM319264	Liv21Pre	H1_transplant	baseline	cold_preservation	P21	yes	DBD	NR	NR	
+GSE12720	GSM319265	Liv23Don	H2_before_cold	baseline	pre_ischemia	P23b	yes	LD	NR	NR	
+GSE12720	GSM319266	Liv23Post	H1_transplant	reperfusion	cold_preservation	P23	yes	LD	NR	NR	
+GSE12720	GSM319267	Liv24Don	H2_before_cold	baseline	pre_ischemia	P24b	yes	DBD	NR	NR	
+GSE12720	GSM319268	Liv24Pre	H1_transplant	baseline	cold_preservation	P24	yes	DBD	NR	NR	
+GSE12720	GSM319269	Liv19 Don	H2_before_cold	baseline	pre_ischemia	P19b	yes	DBD	NR	NR	
+GSE12720	GSM319270	Liv19Post	H1_transplant	reperfusion	cold_preservation	P19	yes	DBD	NR	NR	
+GSE12720	GSM319271	Liv20Pre	H1_transplant	baseline	cold_preservation	P20	yes	DBD	NR	NR	
+GSE12720	GSM319272	Liv21Don	H2_before_cold	baseline	pre_ischemia	P21b	yes	DBD	NR	NR	
+GSE12720	GSM319273	Liv21Post	H1_transplant	reperfusion	cold_preservation	P21	yes	DBD	NR	NR	
+GSE12720	GSM319274	Liv23Pre	H1_transplant	baseline	cold_preservation	P23	yes	LD	NR	NR	
+GSE12720	GSM319275	Liv24Post	H1_transplant	reperfusion	cold_preservation	P24	yes	DBD	NR	NR	
+GSE12720	GSM319276	Liv25Don	H2_before_cold	baseline	pre_ischemia	P25b	yes	DBD	NR	NR	
+GSE12720	GSM319277	Liv26Pre	H1_transplant	baseline	cold_preservation	P26	yes	DBD	NR	NR	
+GSE12720	GSM319278	Liv29Post	H1_transplant	reperfusion	cold_preservation	P29	yes	DBD	NR	NR	
+GSE12720	GSM319279	Liv31Don	H2_before_cold	baseline	pre_ischemia	P31b	yes	DBD	NR	NR	
+GSE12720	GSM319280	Liv32Pre	H1_transplant	baseline	cold_preservation	P32	yes	DBD	NR	NR	
+GSE12720	GSM319281	Liv33Post	H1_transplant	reperfusion	cold_preservation	P33	yes	DBD	NR	NR	
+GSE12720	GSM319282	Liv42Don	H2_before_cold	baseline	pre_ischemia	P42b	yes	LD	NR	NR	
+GSE12720	GSM319283	Liv46Pre	H1_transplant	baseline	cold_preservation	P46	yes	DBD	NR	NR	
+GSE12720	GSM319284	Liv26Don	H2_before_cold	baseline	pre_ischemia	P26b	yes	DBD	NR	NR	
+GSE12720	GSM319285	Liv29Pre	H1_transplant	baseline	cold_preservation	P29	yes	DBD	NR	NR	
+GSE12720	GSM319286	Liv32Don	H2_before_cold	baseline	pre_ischemia	P32b	yes	DBD	NR	NR	
+GSE12720	GSM319287	Liv47Post	H1_transplant	reperfusion	cold_preservation	P47	yes	LD	NR	NR	
+GSE12720	GSM319288	Liv48Don	H2_before_cold	baseline	pre_ischemia	P48b	yes	LD	NR	NR	
+GSE12720	GSM319289	Liv49Pre	H1_transplant	baseline	cold_preservation	P49	yes	DBD	NR	NR	
+GSE12720	GSM319290	Liv50Post	H1_transplant	reperfusion	cold_preservation	P50	yes	LD	NR	NR	
+GSE12720	GSM319291	Liv25Post	H1_transplant	reperfusion	cold_preservation	P25	yes	DBD	NR	NR	
+GSE12720	GSM319292	Liv33Pre	H1_transplant	baseline	cold_preservation	P33	yes	DBD	NR	NR	
+GSE12720	GSM319293	Liv42Post	H1_transplant	reperfusion	cold_preservation	P42	yes	LD	NR	NR	
+GSE12720	GSM319294	Liv46Don	H2_before_cold	baseline	pre_ischemia	P46b	yes	DBD	NR	NR	
+GSE12720	GSM319295	Liv47Pre	H1_transplant	baseline	cold_preservation	P47	yes	LD	NR	NR	
+GSE12720	GSM319296	Liv48Post	H1_transplant	reperfusion	cold_preservation	P48	yes	LD	NR	NR	
+GSE12720	GSM319297	Liv49Don	H2_before_cold	baseline	pre_ischemia	P49b	yes	DBD	NR	NR	
+GSE12720	GSM319298	Liv50Pre	H1_transplant	baseline	cold_preservation	P50	yes	LD	NR	NR	
+GSE12720	GSM319299	Liv29Don	H2_before_cold	baseline	pre_ischemia	P29b	yes	DBD	NR	NR	
+GSE12720	GSM319300	Liv31Pre	H1_transplant	baseline	cold_preservation	P31	yes	DBD	NR	NR	
+GSE12720	GSM319301	Liv32Post	H1_transplant	reperfusion	cold_preservation	P32	yes	DBD	NR	NR	
+GSE12720	GSM319302	Liv33Don	H2_before_cold	baseline	pre_ischemia	P33b	yes	DBD	NR	NR	
+GSE12720	GSM319303	Liv42Pre	H1_transplant	baseline	cold_preservation	P42	yes	LD	NR	NR	
+GSE12720	GSM319304	Liv46Post	H1_transplant	reperfusion	cold_preservation	P46	yes	DBD	NR	NR	
+GSE12720	GSM319305	Liv47Don	H2_before_cold	baseline	pre_ischemia	P47b	yes	LD	NR	NR	
+GSE12720	GSM319306	Liv48Pre	H1_transplant	baseline	cold_preservation	P48	yes	LD	NR	NR	
+GSE12720	GSM319307	Liv25Pre	H1_transplant	baseline	cold_preservation	P25	yes	DBD	NR	NR	
+GSE12720	GSM319308	Liv26Post	H1_transplant	reperfusion	cold_preservation	P26	yes	DBD	NR	NR	
+GSE12720	GSM319309	Liv31Post	H1_transplant	reperfusion	cold_preservation	P31	yes	DBD	NR	NR	
+GSE12720	GSM319310	Liv49Post	H1_transplant	reperfusion	cold_preservation	P49	yes	DBD	NR	NR	
+GSE12720	GSM319311	Liv50Don	H2_before_cold	baseline	pre_ischemia	P50b	yes	LD	NR	NR	
+GSE12720	GSM319312	Liv27Don	H2_before_cold	baseline	pre_ischemia	P27b	yes	DBD	NR	NR	
+GSE12720	GSM319313	Liv27Pre	H1_transplant	baseline	cold_preservation	P27	yes	DBD	NR	NR	
+GSE12720	GSM319314	Liv30Post	H1_transplant	reperfusion	cold_preservation	P30	yes	LD	NR	NR	
+GSE12720	GSM319315	LivPAPre	H1_transplant	baseline	cold_preservation	PA	yes	LD	NR	NR	
+GSE12720	GSM319316	Liv27Post	H1_transplant	reperfusion	cold_preservation	P27	yes	DBD	NR	NR	
+GSE12720	GSM319317	Liv30Don	H2_before_cold	baseline	pre_ischemia	P30b	yes	LD	NR	NR	
+GSE12720	GSM319318	Liv30Pre	H1_transplant	baseline	cold_preservation	P30	yes	LD	NR	NR	
+GSE12720	GSM319319	LivPADon	H2_before_cold	baseline	pre_ischemia	PAb	yes	LD	NR	NR	
+GSE15480	GSM388400	IPC at preimplantation, 1	H1_IPC_sens	baseline	cold_preservation	p1	yes	DD	IPC	NR	
+GSE15480	GSM388401	IPC at post-reperfusion, 1	H1_IPC_sens	reperfusion	cold_preservation	p1	yes	DD	IPC	NR	
+GSE15480	GSM388402	IPC at preimplantation, 2	H1_IPC_sens	baseline	cold_preservation	p2	yes	DD	IPC	NR	
+GSE15480	GSM388403	IPC at post-reperfusion, 2	H1_IPC_sens	reperfusion	cold_preservation	p2	yes	DD	IPC	NR	
+GSE15480	GSM388404	IPC at preimplantation, 3	H1_IPC_sens	baseline	cold_preservation	p3	yes	DD	IPC	NR	
+GSE15480	GSM388405	IPC at post-reperfusion, 3	H1_IPC_sens	reperfusion	cold_preservation	p3	yes	DD	IPC	NR	
+GSE15480	GSM388406	IPC at preimplantation, 4	H1_IPC_sens	baseline	cold_preservation	p4	yes	DD	IPC	NR	
+GSE15480	GSM388407	IPC at post-reperfusion, 4	H1_IPC_sens	reperfusion	cold_preservation	p4	yes	DD	IPC	NR	
+GSE15480	GSM388408	IPC at preimplantation, 5	H1_IPC_sens	baseline	cold_preservation	p5	yes	DD	IPC	NR	
+GSE15480	GSM388409	IPC at post-reperfusion, 5	H1_IPC_sens	reperfusion	cold_preservation	p5	yes	DD	IPC	NR	
+GSE15480	GSM388410	IPC at preimplantation, 6	H1_IPC_sens	baseline	cold_preservation	p6	yes	DD	IPC	NR	
+GSE15480	GSM388411	IPC at post-reperfusion, 6	H1_IPC_sens	reperfusion	cold_preservation	p6	yes	DD	IPC	NR	
+GSE15480	GSM388412	Standard (no IPC) at preimplantation, 1	H1_transplant	baseline	cold_preservation	s1	yes	DD	STD	NR	
+GSE15480	GSM388413	Standard (no IPC) at post-reperfusion, 1	H1_transplant	reperfusion	cold_preservation	s1	yes	DD	STD	NR	
+GSE15480	GSM388414	Standard (no IPC) at preimplantation, 2	H1_transplant	baseline	cold_preservation	s2	yes	DD	STD	NR	
+GSE15480	GSM388415	Standard (no IPC) at post-reperfusion, 2	H1_transplant	reperfusion	cold_preservation	s2	yes	DD	STD	NR	
+GSE15480	GSM388416	Standard (no IPC) at preimplantation, 3	H1_transplant	baseline	cold_preservation	s3	yes	DD	STD	NR	
+GSE15480	GSM388417	Standard (no IPC) at post-reperfusion, 3	H1_transplant	reperfusion	cold_preservation	s3	yes	DD	STD	NR	
+GSE15480	GSM388418	Standard (no IPC) at preimplantation, 4	H1_transplant	baseline	cold_preservation	s4	yes	DD	STD	NR	
+GSE15480	GSM388419	Standard (no IPC) at post-reperfusion, 4	H1_transplant	reperfusion	cold_preservation	s4	yes	DD	STD	NR	
+GSE15480	GSM388420	Standard (no IPC) at preimplantation, 5	H1_transplant	baseline	cold_preservation	s5	yes	DD	STD	NR	
+GSE15480	GSM388421	Standard (no IPC) at post-reperfusion, 5	H1_transplant	reperfusion	cold_preservation	s5	yes	DD	STD	NR	
+GSE15480	GSM388422	Standard (no IPC) at preimplantation, 6	H1_transplant	baseline	cold_preservation	s6	yes	DD	STD	NR	
+GSE15480	GSM388423	Standard (no IPC) at post-reperfusion, 6	H1_transplant	reperfusion	cold_preservation	s6	yes	DD	STD	NR	
+GSE23649	GSM580236	LD1A	H2_before_cold	baseline	pre_ischemia	LD1	yes	LD	NR	NR	
+GSE23649	GSM580237	LD1B	H2_before_cold	reperfusion	pre_ischemia	LD1	yes	LD	NR	NR	
+GSE23649	GSM580238	LD3A	H2_before_cold	baseline	pre_ischemia	LD3	yes	LD	NR	NR	
+GSE23649	GSM580239	LD3B	H2_before_cold	reperfusion	pre_ischemia	LD3	yes	LD	NR	NR	
+GSE23649	GSM580240	LD4A	H2_before_cold	baseline	pre_ischemia	LD4	yes	LD	NR	NR	
+GSE23649	GSM580241	LD4B	H2_before_cold	reperfusion	pre_ischemia	LD4	yes	LD	NR	NR	
+GSE23649	GSM580242	LD5A	H2_before_cold	baseline	pre_ischemia	LD5	yes	LD	NR	NR	
+GSE23649	GSM580243	LD5B	H2_before_cold	reperfusion	pre_ischemia	LD5	yes	LD	NR	NR	
+GSE23649	GSM580244	LD6A	H2_before_cold	baseline	pre_ischemia	LD6	yes	LD	NR	NR	
+GSE23649	GSM580245	LD6B	H2_before_cold	reperfusion	pre_ischemia	LD6	yes	LD	NR	NR	
+GSE23649	GSM580246	LD8A	H2_before_cold	baseline	pre_ischemia	LD8	yes	LD	NR	NR	
+GSE23649	GSM580247	LD8B	H2_before_cold	reperfusion	pre_ischemia	LD8	yes	LD	NR	NR	
+GSE23649	GSM580248	LD9A	H2_before_cold	baseline	pre_ischemia	LD9	yes	LD	NR	NR	
+GSE23649	GSM580249	LD9B	H2_before_cold	reperfusion	pre_ischemia	LD9	yes	LD	NR	NR	
+GSE23649	GSM580250	LD10A	H2_before_cold	baseline	pre_ischemia	LD10	yes	LD	NR	NR	
+GSE23649	GSM580251	LD10B	H2_before_cold	reperfusion	pre_ischemia	LD10	yes	LD	NR	NR	
+GSE23649	GSM580252	LD11A	H2_before_cold	baseline	pre_ischemia	LD11	yes	LD	NR	NR	
+GSE23649	GSM580253	LD11B	H2_before_cold	reperfusion	pre_ischemia	LD11	yes	LD	NR	NR	
+GSE23649	GSM580254	DCD1A	H2_before_cold	baseline	pre_ischemia	DCD1	yes	DCD	NR	NR	
+GSE23649	GSM580255	DCD1B	H2_before_cold	reperfusion	pre_ischemia	DCD1	yes	DCD	NR	NR	
+GSE23649	GSM580256	DCD3A	H2_before_cold	baseline	pre_ischemia	DCD3	yes	DCD	NR	NR	
+GSE23649	GSM580257	DCD3B	H2_before_cold	reperfusion	pre_ischemia	DCD3	yes	DCD	NR	NR	
+GSE23649	GSM580258	DCD4A	H2_before_cold	baseline	pre_ischemia	DCD4	yes	DCD	NR	NR	
+GSE23649	GSM580259	DCD4B	H2_before_cold	reperfusion	pre_ischemia	DCD4	yes	DCD	NR	NR	
+GSE23649	GSM580260	DCD5A	H2_before_cold	baseline	pre_ischemia	DCD5	yes	DCD	NR	NR	
+GSE23649	GSM580261	DCD5B	H2_before_cold	reperfusion	pre_ischemia	DCD5	yes	DCD	NR	NR	
+GSE23649	GSM580262	DCD6A	H2_before_cold	baseline	pre_ischemia	DCD6	yes	DCD	NR	NR	
+GSE23649	GSM580263	DCD6B	H2_before_cold	reperfusion	pre_ischemia	DCD6	yes	DCD	NR	NR	
+GSE23649	GSM580264	DCD7A	H2_before_cold	baseline	pre_ischemia	DCD7	yes	DCD	NR	NR	
+GSE23649	GSM580265	DCD7B	H2_before_cold	reperfusion	pre_ischemia	DCD7	yes	DCD	NR	NR	
+GSE23649	GSM580266	DCD8A	H2_before_cold	baseline	pre_ischemia	DCD8	yes	DCD	NR	NR	
+GSE23649	GSM580267	DCD8B	H2_before_cold	reperfusion	pre_ischemia	DCD8	yes	DCD	NR	NR	
+GSE23649	GSM580268	DCD9A	H2_before_cold	baseline	pre_ischemia	DCD9	yes	DCD	NR	NR	
+GSE23649	GSM580269	DCD9B	H2_before_cold	reperfusion	pre_ischemia	DCD9	yes	DCD	NR	NR	
+GSE23649	GSM580270	EAD1A	H2_before_cold	baseline	pre_ischemia	ED1	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580271	EAD1B	H2_before_cold	reperfusion	pre_ischemia	ED1	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580272	EAD2A	H2_before_cold	baseline	pre_ischemia	ED2	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580273	EAD2B	H2_before_cold	reperfusion	pre_ischemia	ED2	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580274	EAD3A	H2_before_cold	baseline	pre_ischemia	ED3	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580275	EAD3B	H2_before_cold	reperfusion	pre_ischemia	ED3	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580276	EAD4A	H2_before_cold	baseline	pre_ischemia	ED4	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580277	EAD4B	H2_before_cold	reperfusion	pre_ischemia	ED4	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580278	EAD6A	H2_before_cold	baseline	pre_ischemia	ED6	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580279	EAD6B	H2_before_cold	reperfusion	pre_ischemia	ED6	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580280	EAD7A	H2_before_cold	baseline	pre_ischemia	ED7	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580281	EAD7B	H2_before_cold	reperfusion	pre_ischemia	ED7	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580282	EAD9A	H2_before_cold	baseline	pre_ischemia	ED9	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580283	EAD9B	H2_before_cold	reperfusion	pre_ischemia	ED9	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580284	EAD11A	H2_before_cold	baseline	pre_ischemia	ED11	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580285	EAD11B	H2_before_cold	reperfusion	pre_ischemia	ED11	yes	DBD_EAD	NR	NR	
+GSE23649	GSM580286	DBD3A	H2_before_cold	baseline	pre_ischemia	DD3	yes	DBD	NR	NR	
+GSE23649	GSM580287	DBD3B	H2_before_cold	reperfusion	pre_ischemia	DD3	yes	DBD	NR	NR	
+GSE23649	GSM580288	DBD4A	H2_before_cold	baseline	pre_ischemia	DD4	yes	DBD	NR	NR	
+GSE23649	GSM580289	DBD4B	H2_before_cold	reperfusion	pre_ischemia	DD4	yes	DBD	NR	NR	
+GSE23649	GSM580290	DBD5A	H2_before_cold	baseline	pre_ischemia	DD5	yes	DBD	NR	NR	
+GSE23649	GSM580291	DBD5B	H2_before_cold	reperfusion	pre_ischemia	DD5	yes	DBD	NR	NR	
+GSE23649	GSM580292	DBD6A	H2_before_cold	baseline	pre_ischemia	DD6	yes	DBD	NR	NR	
+GSE23649	GSM580293	DBD6B	H2_before_cold	reperfusion	pre_ischemia	DD6	yes	DBD	NR	NR	
+GSE23649	GSM580294	DBD7A	H2_before_cold	baseline	pre_ischemia	DD7	yes	DBD	NR	NR	
+GSE23649	GSM580295	DBD7B	H2_before_cold	reperfusion	pre_ischemia	DD7	yes	DBD	NR	NR	
+GSE23649	GSM580296	DBD8A	H2_before_cold	baseline	pre_ischemia	DD8	yes	DBD	NR	NR	
+GSE23649	GSM580297	DBD8B	H2_before_cold	reperfusion	pre_ischemia	DD8	yes	DBD	NR	NR	
+GSE23649	GSM580298	DBD10A	H2_before_cold	baseline	pre_ischemia	DD10	yes	DBD	NR	NR	
+GSE23649	GSM580299	DBD10B	H2_before_cold	reperfusion	pre_ischemia	DD10	yes	DBD	NR	NR	
+GSE23649	GSM580300	DBD11A	H2_before_cold	baseline	pre_ischemia	DD11	yes	DBD	NR	NR	
+GSE23649	GSM580301	DBD11B	H2_before_cold	reperfusion	pre_ischemia	DD11	yes	DBD	NR	NR	
+GSE23649	GSM580302	CONT1	H2_before_cold	control	pre_ischemia	CONT1	no		NR	NR	
+GSE23649	GSM580303	CONT2	H2_before_cold	control	pre_ischemia	CONT2	no		NR	NR	
+GSE23649	GSM580304	CONT3	H2_before_cold	control	pre_ischemia	CONT3	no		NR	NR	
+GSE151648	GSM4587525	100-Bx1	H1_transplant	baseline	cold_preservation	100	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587526	100-Bx2	H1_transplant	reperfusion	cold_preservation	100	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587527	102-Bx1	H1_transplant	baseline	cold_preservation	102	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587528	102-Bx2	H1_transplant	reperfusion	cold_preservation	102	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587529	103-Bx1	H1_transplant	baseline	cold_preservation	103	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587530	103-Bx2	H1_transplant	reperfusion	cold_preservation	103	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587531	105-Bx1	H1_transplant	baseline	cold_preservation	105	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587532	105-Bx2	H1_transplant	reperfusion	cold_preservation	105	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587533	106-Bx1	H1_transplant	baseline	cold_preservation	106	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587534	106-Bx2	H1_transplant	reperfusion	cold_preservation	106	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587535	107-Bx1	H1_transplant	baseline	cold_preservation	107	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587536	107-Bx2	H1_transplant	reperfusion	cold_preservation	107	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587537	108-Bx1	H1_transplant	baseline	cold_preservation	108	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587538	108-Bx2	H1_transplant	reperfusion	cold_preservation	108	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587539	109-Bx1	H1_transplant	baseline	cold_preservation	109	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587540	109-Bx2	H1_transplant	reperfusion	cold_preservation	109	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587541	111-Bx1	H1_transplant	baseline	cold_preservation	111	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587542	111-Bx2	H1_transplant	reperfusion	cold_preservation	111	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587543	112-Bx1	H1_transplant	baseline	cold_preservation	112	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587544	112-Bx2	H1_transplant	reperfusion	cold_preservation	112	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587545	113-Bx1	H1_transplant	baseline	cold_preservation	113	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587546	113-Bx2	H1_transplant	reperfusion	cold_preservation	113	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587547	114-Bx1	H1_transplant	baseline	cold_preservation	114	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587548	114-Bx2	H1_transplant	reperfusion	cold_preservation	114	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587549	115-Bx1	H1_transplant	baseline	cold_preservation	115	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587550	115-Bx2	H1_transplant	reperfusion	cold_preservation	115	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587551	116-Bx1	H1_transplant	baseline	cold_preservation	116	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587552	116-Bx2	H1_transplant	reperfusion	cold_preservation	116	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587553	117-Bx1	H1_transplant	baseline	cold_preservation	117	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587554	117-Bx2	H1_transplant	reperfusion	cold_preservation	117	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587555	118-Bx1	H1_transplant	baseline	cold_preservation	118	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587556	118-Bx2	H1_transplant	reperfusion	cold_preservation	118	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587557	120-Bx1	H1_transplant	baseline	cold_preservation	120	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587558	120-Bx2	H1_transplant	reperfusion	cold_preservation	120	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587559	121-Bx1	H1_transplant	baseline	cold_preservation	121	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587560	121-Bx2	H1_transplant	reperfusion	cold_preservation	121	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587561	122-Bx1	H1_transplant	baseline	cold_preservation	122	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587562	122-Bx2	H1_transplant	reperfusion	cold_preservation	122	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587563	123-Bx1	H1_transplant	baseline	cold_preservation	123	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587564	123-Bx2	H1_transplant	reperfusion	cold_preservation	123	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587565	124-Bx1	H1_transplant	baseline	cold_preservation	124	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587566	124-Bx2	H1_transplant	reperfusion	cold_preservation	124	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587567	125-Bx1	H1_transplant	baseline	cold_preservation	125	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587568	125-Bx2	H1_transplant	reperfusion	cold_preservation	125	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587569	126-Bx1	H1_transplant	baseline	cold_preservation	126	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587570	126-Bx2	H1_transplant	reperfusion	cold_preservation	126	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587571	127-Bx1	H1_transplant	baseline	cold_preservation	127	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587572	127-Bx2	H1_transplant	reperfusion	cold_preservation	127	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587573	128-Bx1	H1_transplant	baseline	cold_preservation	128	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587574	128-Bx2	H1_transplant	reperfusion	cold_preservation	128	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587575	129-Bx1	H1_transplant	baseline	cold_preservation	129	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587576	129-Bx2	H1_transplant	reperfusion	cold_preservation	129	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587577	82-Bx1	H1_transplant	baseline	cold_preservation	82	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587578	82-Bx2	H1_transplant	reperfusion	cold_preservation	82	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587579	85-Bx1	H1_transplant	baseline	cold_preservation	85	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587580	85-Bx2	H1_transplant	reperfusion	cold_preservation	85	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587581	86-Bx1	H1_transplant	baseline	cold_preservation	86	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587582	86-Bx2	H1_transplant	reperfusion	cold_preservation	86	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587583	87-Bx1	H1_transplant	baseline	cold_preservation	87	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587584	87-Bx2	H1_transplant	reperfusion	cold_preservation	87	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587585	88-Bx1	H1_transplant	baseline	cold_preservation	88	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587586	88-Bx2	H1_transplant	reperfusion	cold_preservation	88	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587587	89-Bx1	H1_transplant	baseline	cold_preservation	89	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587588	89-Bx2	H1_transplant	reperfusion	cold_preservation	89	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587589	91-Bx1	H1_transplant	baseline	cold_preservation	91	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587590	91-Bx2	H1_transplant	reperfusion	cold_preservation	91	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587591	92-Bx1	H1_transplant	baseline	cold_preservation	92	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587592	92-Bx2	H1_transplant	reperfusion	cold_preservation	92	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587593	93-Bx1	H1_transplant	baseline	cold_preservation	93	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587594	93-Bx2	H1_transplant	reperfusion	cold_preservation	93	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587595	94-Bx1	H1_transplant	baseline	cold_preservation	94	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587596	94-Bx2	H1_transplant	reperfusion	cold_preservation	94	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587597	95-Bx1	H1_transplant	baseline	cold_preservation	95	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587598	95-Bx2	H1_transplant	reperfusion	cold_preservation	95	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587599	96-Bx1	H1_transplant	baseline	cold_preservation	96	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587600	96-Bx2	H1_transplant	reperfusion	cold_preservation	96	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587601	97-Bx1	H1_transplant	baseline	cold_preservation	97	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587602	97-Bx2	H1_transplant	reperfusion	cold_preservation	97	yes	DD_unspecified	NR	IRI+	
+GSE151648	GSM4587603	98-Bx1	H1_transplant	baseline	cold_preservation	98	yes	DD_unspecified	NR	IRI-	
+GSE151648	GSM4587604	98-Bx2	H1_transplant	reperfusion	cold_preservation	98	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332515	RJBx1	H1_transplant	baseline	cold_preservation	RJ	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332516	RJBx2	H1_transplant	reperfusion	cold_preservation	RJ	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332517	MJBx1	H1_transplant	baseline	cold_preservation	MJ	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332518	MJBx2	H1_transplant	reperfusion	cold_preservation	MJ	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332519	HBBX1	H1_transplant	baseline	cold_preservation	HB	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332520	HBBx2	H1_transplant	reperfusion	cold_preservation	HB	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332521	OCBx1	H1_transplant	baseline	cold_preservation	OC	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332522	OCBx2	H1_transplant	reperfusion	cold_preservation	OC	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332523	Pt2Bx1	H1_transplant	baseline	cold_preservation	Pt2	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332524	Pt2Bx2	H1_transplant	reperfusion	cold_preservation	Pt2	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332525	Pt6Bx1	H1_transplant	baseline	cold_preservation	Pt6	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332526	Pt6Bx2	H1_transplant	reperfusion	cold_preservation	Pt6	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332527	Pt8Bx1	H1_transplant	baseline	cold_preservation	Pt8	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332528	Pt8Bx2	H1_transplant	reperfusion	cold_preservation	Pt8	yes	DD_unspecified	NR	IRI-	
+GSE87487	GSM2332529	Pt9Bx1	H1_transplant	baseline	cold_preservation	Pt9	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332530	Pt9Bx2	H1_transplant	reperfusion	cold_preservation	Pt9	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332531	Pt10Bx1	H1_transplant	baseline	cold_preservation	Pt10	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332532	Pt10Bx2	H1_transplant	reperfusion	cold_preservation	Pt10	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332533	Pt12Bx1	H1_transplant	baseline	cold_preservation	Pt12	yes	DD_unspecified	NR	IRI+	
+GSE87487	GSM2332534	Pt12Bx2	H1_transplant	reperfusion	cold_preservation	Pt12	yes	DD_unspecified	NR	IRI+	
+GSE113024	GSM3093815	CLT_D11	H1_transplant	baseline	cold_preservation	CLT1	yes	DD_unspecified	NR	NR	
+GSE113024	GSM3093816	CLT_D21	H1_transplant	baseline	cold_preservation	CLT2	yes	DD_unspecified	NR	NR	
+GSE113024	GSM3093817	CLT_D31	H1_transplant	baseline	cold_preservation	CLT3	yes	DD_unspecified	NR	NR	
+GSE113024	GSM3093818	CLT_D12	H1_transplant	reperfusion	cold_preservation	CLT1	yes	DD_unspecified	NR	NR	
+GSE113024	GSM3093819	CLT_D22	H1_transplant	reperfusion	cold_preservation	CLT2	yes	DD_unspecified	NR	NR	
+GSE113024	GSM3093820	CLT_D32	H1_transplant	reperfusion	cold_preservation	CLT3	yes	DD_unspecified	NR	NR	
+GSE113024	GSM3093821	IFLT_D11	H1_transplant	baseline	normothermic_perfusion	IFLT1	no	DD_unspecified	NR	NR	
+GSE113024	GSM3093822	IFLT_D21	H1_transplant	baseline	normothermic_perfusion	IFLT2	no	DD_unspecified	NR	NR	
+GSE113024	GSM3093823	IFLT_D31	H1_transplant	baseline	normothermic_perfusion	IFLT3	no	DD_unspecified	NR	NR	
+GSE113024	GSM3093824	IFLT_D12	H1_transplant	reperfusion	normothermic_perfusion	IFLT1	no	DD_unspecified	NR	NR	
+GSE113024	GSM3093825	IFLT_D22	H1_transplant	reperfusion	normothermic_perfusion	IFLT2	no	DD_unspecified	NR	NR	
+GSE113024	GSM3093826	IFLT_D32	H1_transplant	reperfusion	normothermic_perfusion	IFLT3	no	DD_unspecified	NR	NR	
+GSE112713	GSM3081877	1CB	H1_transplant	baseline	cold_preservation	1C	yes	DBD	NR	NR	
+GSE112713	GSM3081878	1CC	H1_transplant	reperfusion	cold_preservation	1C	yes	DBD	NR	NR	
+GSE112713	GSM3081879	1MB	H2_exvivo	baseline	normothermic_perfusion	1M	no	DBD	NR	NR	
+GSE112713	GSM3081880	1MC	H2_exvivo	reperfusion	normothermic_perfusion	1M	no	DBD	NR	NR	
+GSE112713	GSM3081881	2CB	H1_transplant	baseline	cold_preservation	2C	yes	DBD	NR	NR	
+GSE112713	GSM3081882	2CC	H1_transplant	reperfusion	cold_preservation	2C	yes	DBD	NR	NR	
+GSE112713	GSM3081883	3MA	H2_exvivo	baseline	normothermic_perfusion	3MA	no	DBD	NR	NR	
+GSE112713	GSM3081884	3MB	H2_exvivo	baseline	normothermic_perfusion	3M	no	DBD	NR	NR	
+GSE112713	GSM3081885	3MC	H2_exvivo	reperfusion	normothermic_perfusion	3M	no	DBD	NR	NR	
+GSE112713	GSM3081886	4CB	H1_transplant	baseline	cold_preservation	4C	yes	DBD	NR	NR	
+GSE112713	GSM3081887	4CC	H1_transplant	reperfusion	cold_preservation	4C	yes	DBD	NR	NR	
+GSE112713	GSM3081888	4MB	H2_exvivo	baseline	normothermic_perfusion	4M	no	DBD	NR	NR	
+GSE112713	GSM3081889	4MC	H2_exvivo	reperfusion	normothermic_perfusion	4M	no	DBD	NR	NR	
+GSE112713	GSM3081890	6CB	H1_transplant	baseline	cold_preservation	6C	yes	DBD	NR	NR	
+GSE112713	GSM3081891	6CC	H1_transplant	reperfusion	cold_preservation	6C	yes	DBD	NR	NR	
+GSE112713	GSM3081892	5MB	H2_exvivo	baseline	normothermic_perfusion	5M	no	DBD	NR	NR	
+GSE112713	GSM3081893	5MC	H2_exvivo	reperfusion	normothermic_perfusion	5M	no	DBD	NR	NR	
+GSE112713	GSM3081894	7CB	H1_transplant	baseline	cold_preservation	7C	yes	DBD	NR	NR	
+GSE112713	GSM3081895	7CC	H1_transplant	reperfusion	cold_preservation	7C	yes	DBD	NR	NR	
+GSE112713	GSM3081896	6MB	H2_exvivo	baseline	normothermic_perfusion	6M	no	DBD	NR	NR	
+GSE112713	GSM3081897	6MC	H2_exvivo	reperfusion	normothermic_perfusion	6M	no	DBD	NR	NR	
+GSE112713	GSM3081898	7MB	H2_exvivo	baseline	normothermic_perfusion	7M	no	DBD	NR	NR	
+GSE112713	GSM3081899	8CC	H1_transplant	reperfusion	cold_preservation	8C	yes	DBD	NR	NR	
+GSE112713	GSM3081900	8CB	H1_transplant	baseline	cold_preservation	8C	yes	DBD	NR	NR	
+GSE112713	GSM3081901	7MC	H2_exvivo	reperfusion	normothermic_perfusion	7M	no	DBD	NR	NR	
+GSE112713	GSM3081902	9CB	H1_transplant	baseline	cold_preservation	9C	yes	DBD	NR	NR	
+GSE112713	GSM3081903	9CC	H1_transplant	reperfusion	cold_preservation	9C	yes	DBD	NR	NR	
+GSE112713	GSM3081904	9MB	H2_exvivo	baseline	normothermic_perfusion	9M	no	DBD	NR	NR	
+GSE112713	GSM3081905	9MC	H2_exvivo	reperfusion	normothermic_perfusion	9M	no	DBD	NR	NR	
+GSE112713	GSM3081906	10CB	H1_transplant	baseline	cold_preservation	10C	yes	DBD	NR	NR	
+GSE112713	GSM3081907	10CC	H1_transplant	reperfusion	cold_preservation	10C	yes	DBD	NR	NR	
+GSE112713	GSM3081908	11MB	H2_exvivo	baseline	normothermic_perfusion	11M	no	DBD	NR	NR	
+GSE112713	GSM3081909	11MC	H2_exvivo	reperfusion	normothermic_perfusion	11M	no	DBD	NR	NR	
+GSE112713	GSM3081910	11CB	H1_transplant	baseline	cold_preservation	11C	yes	DBD	NR	NR	
+GSE112713	GSM3081911	11CC	H1_transplant	reperfusion	cold_preservation	11C	yes	DBD	NR	NR	
+GSE112713	GSM3081912	12MA	H2_exvivo	baseline	normothermic_perfusion	12MA	no	DBD	NR	NR	
+GSE112713	GSM3081913	12MB	H2_exvivo	baseline	normothermic_perfusion	12M	no	DBD	NR	NR	
+GSE112713	GSM3081914	12MC	H2_exvivo	reperfusion	normothermic_perfusion	12M	no	DBD	NR	NR	
+GSE112713	GSM3081915	13CB	H1_transplant	baseline	cold_preservation	13C	yes	DBD	NR	NR	
+GSE112713	GSM3081916	13CC	H1_transplant	reperfusion	cold_preservation	13C	yes	DBD	NR	NR	
+GSE112713	GSM3081917	13MA	H2_exvivo	baseline	normothermic_perfusion	13MA	no	DBD	NR	NR	
+GSE112713	GSM3081918	13MB	H2_exvivo	baseline	normothermic_perfusion	13M	no	DBD	NR	NR	
+GSE112713	GSM3081919	13MC	H2_exvivo	reperfusion	normothermic_perfusion	13M	no	DBD	NR	NR	
+GSE112713	GSM3081920	14CB	H1_transplant	baseline	cold_preservation	14C	yes	DBD	NR	NR	
+GSE112713	GSM3081921	14CC	H1_transplant	reperfusion	cold_preservation	14C	yes	DBD	NR	NR	
+GSE112713	GSM3081922	14MA	H2_exvivo	baseline	normothermic_perfusion	14MA	no	DBD	NR	NR	
+GSE112713	GSM3081923	14MB	H2_exvivo	baseline	normothermic_perfusion	14M	no	DBD	NR	NR	
+GSE112713	GSM3081924	14MC	H2_exvivo	reperfusion	normothermic_perfusion	14M	no	DBD	NR	NR	
+GSE12720	GSM319257	LivPAPost	H2_before_cold	reperfusion	pre_ischemia	PAb	yes	LD	NR	NR	
+GSE12720	GSM319259	LivVCUPost(RC)	H2_before_cold	reperfusion	pre_ischemia	VCUb	yes	LD	NR	NR	
+GSE12720	GSM319263	Liv20Post	H2_before_cold	reperfusion	pre_ischemia	P20b	yes	DBD	NR	NR	
+GSE12720	GSM319266	Liv23Post	H2_before_cold	reperfusion	pre_ischemia	P23b	yes	LD	NR	NR	
+GSE12720	GSM319270	Liv19Post	H2_before_cold	reperfusion	pre_ischemia	P19b	yes	DBD	NR	NR	
+GSE12720	GSM319273	Liv21Post	H2_before_cold	reperfusion	pre_ischemia	P21b	yes	DBD	NR	NR	
+GSE12720	GSM319275	Liv24Post	H2_before_cold	reperfusion	pre_ischemia	P24b	yes	DBD	NR	NR	
+GSE12720	GSM319278	Liv29Post	H2_before_cold	reperfusion	pre_ischemia	P29b	yes	DBD	NR	NR	
+GSE12720	GSM319281	Liv33Post	H2_before_cold	reperfusion	pre_ischemia	P33b	yes	DBD	NR	NR	
+GSE12720	GSM319287	Liv47Post	H2_before_cold	reperfusion	pre_ischemia	P47b	yes	LD	NR	NR	
+GSE12720	GSM319290	Liv50Post	H2_before_cold	reperfusion	pre_ischemia	P50b	yes	LD	NR	NR	
+GSE12720	GSM319291	Liv25Post	H2_before_cold	reperfusion	pre_ischemia	P25b	yes	DBD	NR	NR	
+GSE12720	GSM319293	Liv42Post	H2_before_cold	reperfusion	pre_ischemia	P42b	yes	LD	NR	NR	
+GSE12720	GSM319296	Liv48Post	H2_before_cold	reperfusion	pre_ischemia	P48b	yes	LD	NR	NR	
+GSE12720	GSM319301	Liv32Post	H2_before_cold	reperfusion	pre_ischemia	P32b	yes	DBD	NR	NR	
+GSE12720	GSM319304	Liv46Post	H2_before_cold	reperfusion	pre_ischemia	P46b	yes	DBD	NR	NR	
+GSE12720	GSM319308	Liv26Post	H2_before_cold	reperfusion	pre_ischemia	P26b	yes	DBD	NR	NR	
+GSE12720	GSM319309	Liv31Post	H2_before_cold	reperfusion	pre_ischemia	P31b	yes	DBD	NR	NR	
+GSE12720	GSM319310	Liv49Post	H2_before_cold	reperfusion	pre_ischemia	P49b	yes	DBD	NR	NR	
+GSE12720	GSM319314	Liv30Post	H2_before_cold	reperfusion	pre_ischemia	P30b	yes	LD	NR	NR	
+GSE12720	GSM319316	Liv27Post	H2_before_cold	reperfusion	pre_ischemia	P27b	yes	DBD	NR	NR	
+GSE283907	GSM8674172	Human liver,pre-OLT,control1	H1_transplant	baseline	cold_preservation	olt1	yes	DCD	NR	NR	Sham1
+GSE283907	GSM8674173	Human liver,pre-OLT,control2	H1_transplant	baseline	cold_preservation	olt2	yes	DCD	NR	NR	Sham2
+GSE283907	GSM8674174	Human liver,pre-OLT,control3	H1_transplant	baseline	cold_preservation	olt3	yes	DCD	NR	NR	sham4
+GSE283907	GSM8674175	Human liver,post-OLT,IR1	H1_transplant	reperfusion	cold_preservation	olt1	yes	DCD	NR	NR	IR11
+GSE283907	GSM8674176	Human liver,post-OLT,IR2	H1_transplant	reperfusion	cold_preservation	olt2	yes	DCD	NR	NR	IR13
+GSE283907	GSM8674177	Human liver,post-OLT,IR3	H1_transplant	reperfusion	cold_preservation	olt3	yes	DCD	NR	NR	IR15
+GSE14951	GSM372247	Normal liver N10_E-AFMX-11-448274747	H2_before_cold	control	pre_ischemia	N10	no				
+GSE14951	GSM372248	Normal liver N11_E-AFMX-11-448274825	H2_before_cold	control	pre_ischemia	N11	no				
+GSE14951	GSM372249	Normal liver N12_E-AFMX-11-448274905	H2_before_cold	control	pre_ischemia	N12	no				
+GSE14951	GSM372250	Normal liver N13_E-AFMX-11-448274985	H2_before_cold	control	pre_ischemia	N13	no				
+GSE14951	GSM372251	Normal liver N15_E-AFMX-11-448274667	H2_before_cold	control	pre_ischemia	N15	no				
+GSE14951	GSM372252	Donor liver T0-08	H2_before_cold	baseline	pre_ischemia	T8	yes	DBD	NR	NR	
+GSE14951	GSM372254	Donor liver T0-10	H2_before_cold	baseline	pre_ischemia	T10	yes	DBD	NR	NR	
+GSE14951	GSM372256	Donor liver T0-15	H2_before_cold	baseline	pre_ischemia	T15	yes	DBD	NR	NR	
+GSE14951	GSM372257	Donor liver T0-16	H2_before_cold	baseline	pre_ischemia	T16	yes	DBD	NR	NR	
+GSE14951	GSM372567	Donor liver T0-17	H2_before_cold	baseline	pre_ischemia	T17	yes	DBD	NR	NR	
+GSE14951	GSM372599	Transplanted-reperfused liver T2-08	H2_before_cold	reperfusion	pre_ischemia	T8	yes	DBD	NR	NR	
+GSE14951	GSM372600	Transplanted-reperfused liver T2-10	H2_before_cold	reperfusion	pre_ischemia	T10	yes	DBD	NR	NR	
+GSE14951	GSM373314	Transplanted-reperfused liver T2-15	H2_before_cold	reperfusion	pre_ischemia	T15	yes	DBD	NR	NR	
+GSE14951	GSM373315	Transplanted-reperfused liver T2-16	H2_before_cold	reperfusion	pre_ischemia	T16	yes	DBD	NR	NR	
+GSE14951	GSM373324	Transplanted-reperfused liver T2-17	H2_before_cold	reperfusion	pre_ischemia	T17	yes	DBD	NR	NR	
