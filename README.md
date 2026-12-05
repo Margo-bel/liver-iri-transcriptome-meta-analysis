@@ -44,51 +44,50 @@ The pipeline generates the consensus transcriptomic signature, performs function
 The pipeline was developed and tested on R version 4.2.0 or higher.
 
 You will need to install the following packages. You can install the CRAN packages using:
-R
+```r
 
-install.packages(c(
-  "metafor", "limma", "edgeR", "GEOquery", "data.table", 
-  "fgsea", "msigdbr", "ggplot2", "dplyr", "tidyr", 
-  "pheatmap", "rentrez", "readxl", "gridExtra", "patchwork"
-))
+    install.packages(c(
+      "metafor", "limma", "edgeR", "GEOquery", "data.table", 
+      "fgsea", "msigdbr", "ggplot2", "dplyr", "tidyr", 
+      "pheatmap", "rentrez", "readxl", "gridExtra", "patchwork"
+    ))
+```
 
 And the Bioconductor packages using:
-R
+```R
 
-if (!require("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
+    if (!require("BiocManager", quietly = TRUE))
+        install.packages("BiocManager")
 
-BiocManager::install(c("DESeq2", "org.Hs.eg.db", "AnnotationDbi"))
+    BiocManager::install(c("DESeq2", "org.Hs.eg.db", "AnnotationDbi"))
+```
 
 ## 💾 Data Preparation
 
 To reproduce the analysis, you must download the raw transcriptomic data from NCBI GEO.
-
-    Create a folder named data/ in the project root.
-
-    Inside data/, create subfolders named exactly as the GSE accession (e.g., data/GSE151648, data/GSE12720).
-
-    Download the _series_matrix.txt or supplementary count/FPKM matrices from GEO and place them into the respective subfolders.
-
-    Ensure the curated_samples.tsv file is placed in the root directory (it is already provided in this repository).
+Create a folder named data/ in the project root.
+Inside data/, create subfolders named exactly as the GSE accession (e.g., data/GSE151648, data/GSE12720).
+Download the _series_matrix.txt or supplementary count/FPKM matrices from GEO and place them into the respective subfolders.
+Ensure the curated_samples.tsv file is placed in the root directory (it is already provided in this repository).
 
 ## 🚀 How to Run
 
-    Open R or RStudio.
-
-    Set the working directory to the project root:
-    R
+Open R or RStudio.
+Set the working directory to the project root:
+```R
 
     setwd("path/to/your/project")
-
-    Run the master script. It will automatically create the results/ folder, execute the analysis in the correct order, and save all outputs.
-    R
+```
+Run the master script. It will automatically create the results/ folder, execute the analysis in the correct order, and save all outputs.
+```R
 
     source("00_run_all.R")
-
+```
 
 ## 📝 Citation
 
 If you use this code or the derived results in your research, please cite our paper:
 
-    Ischenko RV, Antonuk OS, Filimonov DA, et al. Systematic Review and Meta-analysis Reveal Conserved and Cohort-Dependent Transcriptomic Responses to Ischemia–Reperfusion Injury in Liver Transplantation. (Journal Name). 202X; Volume(Issue):Pages.
+```
+Ischenko RV, Antonuk OS, Filimonov DA, et al. Systematic Review and Meta-analysis Reveal Conserved and Cohort-Dependent Transcriptomic Responses to Ischemia–Reperfusion Injury in Liver Transplantation. (Journal Name). 202X; Volume(Issue):Pages.
+```
